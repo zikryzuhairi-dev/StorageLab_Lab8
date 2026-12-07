@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnTask2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 2: Internal storage, cache and external app-specific" />
+
+        <Button
+            android:id="@+id/btnTask3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 3: Shared storage, scoped storage, Photo Picker, SAF and MediaStore" />
+
+        <Button
+            android:id="@+id/btnTask4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 4: SharedPreferences" />
+
+        <Button
+            android:id="@+id/btnTask5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 5: Jetpack DataStore" />
+
+        <Button
+            android:id="@+id/btnTask6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 6: Relational Databases and SQLite Basics" />
+
+        <Button
+            android:id="@+id/btnTask7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 7: SQLiteOpenHelper and CRUD" />
+
+        <Button
+            android:id="@+id/btnTask8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 8: Cursor" />
+
+        <Button
+            android:id="@+id/btnTask9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 9: Importing a .sql file" />
+
+        <Button
+            android:id="@+id/btnTask10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task 10: Room" />
+
+    </LinearLayout>
+</ScrollView>
